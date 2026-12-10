@@ -1,0 +1,10 @@
+# Optional CPU Q4 build; compiling llama.cpp takes extra time on Apple Silicon.
+services:
+  freightquote:
+    build:
+      args:
+        GGUF_BUILD: "1"
+    environment:
+      AI_MODE: ${AI_MODE:-LITE}
+      CPU_BACKEND: gguf
+      ENABLE_NLLB: ${ENABLE_NLLB:-0}

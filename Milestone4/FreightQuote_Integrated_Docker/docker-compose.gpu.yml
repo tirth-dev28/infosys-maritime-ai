@@ -1,0 +1,19 @@
+# NVIDIA GPU Linux / supported Windows WSL2 only; not Apple Silicon Docker.
+services:
+  freightquote:
+    build:
+      args:
+        TORCH_INDEX: https://download.pytorch.org/whl/cu128
+        GPU_BUILD: "1"
+    environment:
+      AI_MODE: ${AI_MODE:-AUTO}
+      ENABLE_NLLB: ${ENABLE_NLLB:-auto}
+      ENABLE_EMBED: ${ENABLE_EMBED:-auto}
+      ENABLE_RERANK: ${ENABLE_RERANK:-auto}
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]

@@ -1,0 +1,39 @@
+services:
+  freightquote:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: freightquote_ai
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      APP_KIND: Freight
+      PERSIST_DIR: /app/data
+      HF_HOME: /models/huggingface
+      TZ: Asia/Kolkata
+      AI_MODE: ${AI_MODE:-AUTO}
+      ENABLE_NLLB: ${ENABLE_NLLB:-auto}
+      ENABLE_EMBED: ${ENABLE_EMBED:-auto}
+      ENABLE_RERANK: ${ENABLE_RERANK:-auto}
+      CPU_BACKEND: ${CPU_BACKEND:-gguf}
+      KB_DRIVE_DIR: /app/knowledge/rag_import
+      CPU_THREADS: ${CPU_THREADS:-4}
+      DEMO_MODE: ${DEMO_MODE:-1}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      HF_TOKEN: ${HF_TOKEN:-}
+      NO_WORKER: ${NO_WORKER:-0}
+    volumes:
+      - app_data:/app/data
+      - hf_cache:/models/huggingface
+      - ./knowledge/rag_import:/app/knowledge/rag_import:ro
+    restart: unless-stopped
+    init: true
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health',timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 180s
+volumes:
+  app_data:
+  hf_cache:
