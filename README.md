@@ -429,11 +429,3 @@ Planned improvements:
 - Keep `.env.example` limited to variable names and safe placeholder values.
 
 
-
-<div align="center">
-
-**FreightQuote AI — Project Documentation**
-
-*Keep this README aligned with the exact code and evidence submitted for evaluation.*
-
-</div>
