@@ -6,7 +6,7 @@ FreightQuote AI is an AI-assisted web platform for maritime freight quotation, r
 
 Developed as part of the Infosys Springboard Internship programme.
 
-**Quick links:** [Overview](#overview) · [Highlights](#project-highlights) · [Milestones](#milestones) · [Demo Video](#demo-video) · [Capabilities](#capabilities) · [Live Monitoring](#live-monitoring-engine) · [AI Copilot](#ai-copilot) · [Knowledge Graph](#knowledge-graph) · [Architecture](#architecture) · [Algorithms](#algorithms-and-formulas) · [Database](#database-architecture) · [API](#api-reference) · [Security](#security-architecture) · [Deployment](#deployment) · [Evaluation](#evaluation) · [Team](#team)
+**Quick links:** [Overview](#overview) · [Highlights](#project-highlights) · [Milestones](#milestones) · [Capabilities](#capabilities) · [Live Monitoring](#live-monitoring-engine) · [AI Copilot](#ai-copilot) · [Knowledge Graph](#knowledge-graph) · [Architecture](#architecture) · [Algorithms](#algorithms-and-formulas) · [Database](#database-architecture) · [API](#api-reference) · [Security](#security-architecture) · [Deployment](#deployment) · [Evaluation](#evaluation) · [Team](#team)
 
 ---
 
@@ -53,13 +53,6 @@ FreightQuote AI combines these checks in a single application. When a quote is r
 | Milestone 3 | Hybrid RAG builder notebook, simulators and the milestone presentation | [Milestone3](Milestone3/) |
 | Milestone 4 | Docker deployment with FULL, LITE and OFF modes, Copilot teaching and tuning, final README and presentation | [Milestone4](Milestone4/) |
 
----
-
-## Demo Video
-
-
-
----
 
 ## Capabilities
 
@@ -806,7 +799,16 @@ The application started from an existing FreightQuote AI baseline, and the team 
 
 ## Team
 
-**Mentor:** _name to be confirmed_
+**Mentor:** Mohamedsipli M
+
+**Team members:**
+
+1. Anshu Bauskar
+2. Aparna Pulimoottil Jaykumar
+3. Bhargav Srikar Chegu
+4. Bhavana Gudavalli
+5. Tirth Tusharkumar Thakkar
+6. Venu Kumar P J
 
 ---
 
@@ -839,7 +841,7 @@ The application started from an existing FreightQuote AI baseline, and the team 
 
 ## Acknowledgements
 
-- **Mentor:** _name to be confirmed_
+- **Mentor:** Mohamedsipli M
 - **Infosys Springboard** for the internship programme and the project brief.
 - **Original baseline:** the FreightQuote AI application provided as the starting point for this project.
 
